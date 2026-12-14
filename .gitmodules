@@ -1,0 +1,4 @@
+[submodule "third_party/StarRailRes"]
+	path = third_party/StarRailRes
+	url = https://github.com/Mar-7th/StarRailRes.git
+	shallow = true

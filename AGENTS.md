@@ -109,7 +109,8 @@
 ```text
 README.md                         # 项目入口、现状、快速开始与入库范围
 AGENTS.md                         # L0 总入口：目标、边界、导航；保持精简稳定
-.gitignore                        # 忽略上游大数据与本地敏感运行产物
+.gitignore                        # 忽略本地敏感运行产物与常见开发垃圾
+.gitmodules                       # 第三方 Git submodule 的地址与配置
 docs/
   game/                           # L1 稳定事实：这是什么游戏、系统规则、术语
     overview.md
@@ -122,12 +123,12 @@ docs/
 artifacts/                        # 运行产物：截图、日志、报告；含账号信息，默认不入 Git
 src/  tests/  config/             # 以后实现时再建，不属于知识分层
 third_party/
-  StarRailRes/                    # 上游数据仓库浅克隆（AGPL-3.0），仅本地保留，不入 Git
+  StarRailRes/                    # 第三方 Git submodule（AGPL-3.0）；主仓库只记录 commit 指针
 ```
 
-`third_party/StarRailRes/` 是 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 的独立浅克隆（2026-12-15 下载，commit `03907e79`，仓库标注 AGPL-3.0），作为原始数据源使用，不并入项目自有知识条目。保留其 `LICENSE` 与 `README.md`；数据使用和再分发遵循上游许可。中文查询数据入口为 `third_party/StarRailRes/index_min/cn/`。
+`third_party/StarRailRes/` 是 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 的 **第三方 Git submodule**，固定上游 commit `03907e79`（2026-12-15 核验，4.7；仓库标注 AGPL-3.0，已配置浅拉取）。主仓库的 `.gitmodules` 与 gitlink 只记录地址和 commit，不复制其约 2.15 GiB 的文件内容；新克隆按 README 初始化子模块。它是独立的数据依赖，不并入项目自有知识与源码；数据使用和再分发遵循上游许可。中文查询数据入口为 `third_party/StarRailRes/index_min/cn/`。
 
-**Git 收录边界**：`docs/` 中自写的规则、流程与实机经验可入库，但正文不得包含 UID、昵称、凭据；`third_party/StarRailRes/` 与 `artifacts/` 已在 `.gitignore` 中排除。前者按 README 的上游克隆命令按需恢复，后者仅在本机保留原始证据；若要把截图纳入版本库，先制作脱敏副本并放到独立于 `artifacts/` 的目录。
+**Git 收录边界**：`docs/` 中自写的规则、流程与实机经验可入库，但正文不得包含 UID、昵称、凭据；`third_party/StarRailRes/` 作为第三方依赖只入库 submodule 指针，不把上游文件内容复制进主仓库；`artifacts/` 在 `.gitignore` 中排除，仅在本机保留原始证据。若要把截图纳入版本库，先制作脱敏副本并放到独立于 `artifacts/` 的目录。
 
 **L0 — 总入口 `AGENTS.md`**
 

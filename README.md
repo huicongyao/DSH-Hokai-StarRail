@@ -8,7 +8,7 @@
 
 - 建立协作约定：[AGENTS.md](AGENTS.md)（目标、边界、消费护栏、完成判定、经验分层）。
 - 实机跑通一次日常主流程，并校正了资料站与当前版本的数值差异。
-- 本地备好社区角色数据仓库 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 的 4.7 快照，便于后续查询角色基础数值、技能倍率、行迹、星魂等。
+- 将社区角色数据仓库 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 登记为 `third_party/StarRailRes` Git submodule，锁定 4.7 快照 `03907e79`，便于后续查询角色基础数值、技能倍率、行迹、星魂等。
 - 记录首轮原始截图与实机观察，作为后续自动化的回归基线。
 
 ## 目标与边界
@@ -34,12 +34,13 @@
 .
 ├── AGENTS.md                         # 协作总入口与规则（入库）
 ├── README.md                         # 本文件（入库）
-├── .gitignore                        # 忽略上游大数据与本地证据
+├── .gitignore                        # 忽略本地敏感运行产物与常见开发垃圾
+├── .gitmodules                       # 第三方子模块地址与配置（入库）
 ├── docs/
 │   └── experience/                   # 按日期记录实机经验（自写部分入库）
 │       └── 2026-12-15-first-daily-run.md
 ├── third_party/
-│   └── StarRailRes/                  # 上游浅克隆，仅本地保留，不入库
+│   └── StarRailRes/                  # 第三方 Git submodule：只入库 commit 指针，不复制数据
 ├── artifacts/                        # 运行截图/日志，含 UID，仅本地保留
 └── src/  tests/  config/             # 规划中，尚无正式代码
 ```
@@ -50,10 +51,16 @@
 
 当前没有“一键运行日常”的入口；现阶段先阅读 [AGENTS.md](AGENTS.md) 和[首轮实机记录](docs/experience/2026-12-15-first-daily-run.md)。
 
-新克隆的仓库不包含约 2.15 GiB 的上游数据。按需在仓库根目录获取：
+`StarRailRes` 是独立维护的第三方数据依赖，以 Git submodule 固定上游 commit，主仓库只记录子模块地址和 commit 指针，不复制它约 2.15 GiB 的文件内容。全新克隆可用浅子模块模式：
 
 ```powershell
-git clone --depth 1 --branch master https://github.com/Mar-7th/StarRailRes.git third_party/StarRailRes
+git clone --recurse-submodules --shallow-submodules https://github.com/huicongyao/DSH-Hokai-StarRail.git
+```
+
+已经克隆主仓库、尚未拉取子模块时：
+
+```powershell
+git submodule update --init --recursive
 ```
 
 中文查询数据位于 `third_party/StarRailRes/index_min/cn/`，可先从 `characters.json` 查角色 ID，再关联技能、行迹、星魂与基础数值文件。
@@ -62,9 +69,9 @@ git clone --depth 1 --branch master https://github.com/Mar-7th/StarRailRes.git t
 
 | 内容 | 是否入库 | 说明 |
 | --- | --- | --- |
-| `AGENTS.md`、`README.md`、`.gitignore` | 是 | 小型、自写、无账号敏感信息 |
+| `AGENTS.md`、`README.md`、`.gitignore`、`.gitmodules` | 是 | 小型、自写、无账号敏感信息 |
 | `docs/` 下自写规则与实机记录 | 是 | 文字经验可审查、可回溯；注意不写 UID、昵称、凭据 |
-| `third_party/StarRailRes/` | 否，已忽略 | 约 2.15 GiB，本身是独立 Git 仓库，且标注 AGPL-3.0；按需用上方命令获取 |
+| `third_party/StarRailRes/` | 仅子模块指针 | Git submodule 固定上游 commit `03907e79`；主仓库不保存约 2.15 GiB 的文件内容，使用时需初始化子模块；上游标注 AGPL-3.0 |
 | `artifacts/` 原始截图/日志 | 否，已忽略 | 截图含 UID、昵称或好友信息，只留本地；公开前必须脱敏 |
 | `src/`、`tests/`、配置模板、依赖清单（以后新增） | 是 | 只提交自写源码、测试与**不含密钥**的示例配置 |
 | `.env`、凭据、Cookie/Token、运行状态、缓存与依赖目录 | 否 | 由 `.gitignore` 兜底 |

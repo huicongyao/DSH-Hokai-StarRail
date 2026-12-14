@@ -1,6 +1,3 @@
-# Upstream data fetched on demand (large, separate Git repository)
-/third_party/StarRailRes/
-
 # Raw run artifacts may contain UID, nicknames, or other account information
 /artifacts/
 
