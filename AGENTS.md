@@ -28,6 +28,7 @@
 | 游戏是什么、稳定规则数值 | [游戏概览](docs/game/overview.md)、[每日基线](docs/game/daily-baseline.md) |
 | 已验证的每日做法与完成判定 | [docs/playbooks/daily.md](docs/playbooks/daily.md) |
 | 某个日期的一次观察/异常 | `docs/experience/`，按日期查，不当永久规则 |
+| 第三方 StarRailRes 究竟存了哪些数据 | [第三方数据清单](docs/reference/starrailres.md)（固定提交快照，不是官方实时数据） |
 
 - 新事实先写可复查的 L3 经验；重复验证后才提炼为 L1/L2；推翻旧结论时更新上层并在旧记录标注，不无痕删除历史。活动规则不稳，留在经验层。
 - 工作状态必须在磁盘：在飞改进只放一份 `docs/iterations/active/`，先写失败证据、根因假设、可证伪预测、验收和回滚，完成或回退后移入 `completed/`。不要靠上一轮对话记忆续做。

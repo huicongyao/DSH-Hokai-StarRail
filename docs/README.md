@@ -9,6 +9,7 @@
 | 了解项目目标和现状 | [根 README](../README.md) | [架构](architecture.md)、[迭代方法](iteration.md) |
 | 今天实际执行每日流程 | [每日 playbook](playbooks/daily.md) | [每日基线](game/daily-baseline.md)、[第二轮实机记录](experience/2026-12-15-evening-second-daily-run.md) |
 | 核对游戏规则/数值/术语 | [游戏概览](game/overview.md) | [每日基线](game/daily-baseline.md)；限时规则查经验，不当稳定常数 |
+| 查第三方 StarRailRes 存了什么、版本/许可是什么 | [StarRailRes 数据清单](reference/starrailres.md) | 上游 `third_party/StarRailRes/README.md`；先确认固定 commit 未升级 |
 | 计划下一项改进 | [候选池](backlog.md) | [迭代流程](iterations/README.md)、[方法](iteration.md)；先在此登记/归档 active |
 | 修改系统边界或加代码 | [系统架构](architecture.md) | [迭代方法](iteration.md)、[AGENTS 硬边界](../AGENTS.md) |
 | 复盘某次实机/失败 | [迭代账本](iterations/README.md) | 对应日期 `experience/`；不要只读成功摘要 |
@@ -50,6 +51,10 @@
 - [experience/2026-12-15-evening-second-daily-run.md](experience/2026-12-15-evening-second-daily-run.md)：晚间复验、瞬时网络错误、稳定性备注。
 - [experience/2026-12-15-claimable-rewards-sweep.md](experience/2026-12-15-claimable-rewards-sweep.md)：邮箱/福利/战令/归程/开场礼/成就领取明细与选择型奖励边界。
 - [experience/2026-12-15-character-trial-jade.md](experience/2026-12-15-character-trial-jade.md)：角色试用与星琼小活动实测；仅阿哈试用领到 20 星琼，记录耗时和未完成项。
+
+### 参考资料与第三方数据
+
+- [reference/starrailres.md](reference/starrailres.md)：固定提交 `03907e79` 的 StarRailRes 工作树清单、索引文件说明、图标/图片/字体分类、来源与许可；升级 submodule 后需重清点。
 
 ## 放入哪一层
 

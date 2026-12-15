@@ -40,7 +40,8 @@
 │   ├── iterations/           # active / completed 迭代账本与模板
 │   ├── game/                 # L1 带日期/版本/来源的稳定游戏事实
 │   ├── playbooks/            # L2 经重复实机验证的做法
-│   └── experience/           # L3 按日期沉淀的实机观察
+│   ├── experience/           # L3 按日期沉淀的实机观察
+│   └── reference/            # 第三方数据实际清单与参考
 ├── scripts/check_repo.py     # 纯标准库仓库传感器（地图/链接/隐私/迭代状态）
 ├── tests/                    # 检查器自身的回归测试
 ├── .githooks/pre-commit      # 本地提前反馈（需显式启用）
@@ -65,7 +66,7 @@ git config core.hooksPath .githooks   # 可选：启用本地 pre-commit；CI �
 
 ## 第三方数据依赖
 
-`StarRailRes` 是独立维护的第三方数据仓库，以 Git submodule 固定上游 commit `03907e79`（2026-12-15 核验，标注 AGPL-3.0）。主仓库只记录地址和 commit，不复制其约 2.15 GiB 的文件；它是只读参考，不并入项目自有知识或执行路径。
+`StarRailRes` 是独立维护的第三方数据仓库，以 Git submodule 固定上游 commit `03907e79`（2026-12-15 核验，标注 AGPL-3.0）。主仓库只记录地址和 commit，不复制上游文件；它是只读参考，不并入项目自有知识或执行路径。固定提交实际存了什么（字体、图标、图片、索引的范围与数量）见 [StarRailRes 数据清单](docs/reference/starrailres.md)。
 
 全新克隆可浅拉取子模块；主仓库已克隆时执行第二条：
 
