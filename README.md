@@ -2,14 +2,14 @@
 
 一个面向《崩坏：星穹铁道》的个人自动化项目：在用户授权的账号上，先实现**稳定、幂等、可恢复**的每日例行，再逐步研究角色养成规划、全地图探索清图与高难副本冲分，并把经过实机验证的经验沉淀成可复用的规则与流程。
 
-> **当前状态（2026-12-15）**：项目尚处初始化阶段，**没有正式自动化程序**。首轮每日已由代理通过桌面操作完成：每日实训 500/500、五档奖励全领、委托领取、合成一次、消耗 120 开拓力，详见[首次每日实机记录](docs/experience/2026-12-15-first-daily-run.md)。
+> **当前状态（2026-12-15）**：项目尚处初始化阶段，**没有正式自动化程序**。已由代理连续两轮实机完成每日（12-14、12-15 游戏日），均达到每日实训 500/500、五档奖励全领、委托领取、合成一次、消耗 120 开拓力。见[首次每日记录](docs/experience/2026-12-15-first-daily-run.md)、[晚间第二次记录](docs/experience/2026-12-15-evening-second-daily-run.md) 和[每日 playbook](docs/playbooks/daily.md)。
 
 ## 当前进展
 
 - 建立协作约定：[AGENTS.md](AGENTS.md)（目标、边界、消费护栏、完成判定、经验分层）。
-- 实机跑通一次日常主流程，并校正了资料站与当前版本的数值差异。
+- 连续两轮实机跑通日常主流程，校正了资料站与当前版本的数值差异，并沉淀首版[每日 playbook](docs/playbooks/daily.md)。
 - 将社区角色数据仓库 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 登记为 `third_party/StarRailRes` Git submodule，锁定 4.7 快照 `03907e79`，便于后续查询角色基础数值、技能倍率、行迹、星魂等。
-- 记录首轮原始截图与实机观察，作为后续自动化的回归基线。
+- 记录两轮原始截图与实机观察，作为后续自动化的回归基线。
 
 ## 目标与边界
 
@@ -45,19 +45,22 @@
 ├── .gitignore                        # 忽略本地敏感运行产物与常见开发垃圾
 ├── .gitmodules                       # 第三方子模块地址与配置（入库）
 ├── docs/
+│   ├── playbooks/
+│   │   └── daily.md                  # 已连续两轮验证的每日流程（入库）
 │   └── experience/                   # 按日期记录实机经验（自写部分入库）
-│       └── 2026-12-15-first-daily-run.md
+│       ├── 2026-12-15-first-daily-run.md
+│       └── 2026-12-15-evening-second-daily-run.md
 ├── third_party/
 │   └── StarRailRes/                  # 第三方 Git submodule：只入库 commit 指针，不复制数据
 ├── artifacts/                        # 运行截图/日志，含 UID，仅本地保留
 └── src/  tests/  config/             # 规划中，尚无正式代码
 ```
 
-未来知识文档的目录约定（`docs/game/`、`docs/playbooks/`、`docs/experience/`）见 AGENTS.md 第 6 节。
+知识文档按 `docs/game/`、`docs/playbooks/`、`docs/experience/` 分层，约定见 AGENTS.md 第 6 节。
 
 ## 快速开始
 
-当前没有“一键运行日常”的入口；现阶段先阅读 [AGENTS.md](AGENTS.md) 和[首轮实机记录](docs/experience/2026-12-15-first-daily-run.md)。
+当前没有“一键运行日常”的入口；现阶段先阅读 [AGENTS.md](AGENTS.md)、[每日 playbook](docs/playbooks/daily.md) 和[首轮实机记录](docs/experience/2026-12-15-first-daily-run.md)。
 
 `StarRailRes` 是独立维护的第三方数据依赖，以 Git submodule 固定上游 commit，主仓库只记录子模块地址和 commit 指针，不复制它约 2.15 GiB 的文件内容。全新克隆可用浅子模块模式：
 
