@@ -1,0 +1,18 @@
+#!/usr/bin/env sh
+# Fast local feedback. Enable with: git config core.hooksPath .githooks
+# CI runs the same guard plus its regression tests; the local hook is optional.
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+
+if command -v python >/dev/null 2>&1; then
+  py=python
+elif command -v python3 >/dev/null 2>&1; then
+  py=python3
+else
+  echo "pre-commit: Python 3.11+ not found; run scripts/check_repo.py in CI or install Python." >&2
+  exit 1
+fi
+
+"$py" scripts/check_repo.py

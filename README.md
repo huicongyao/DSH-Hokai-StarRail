@@ -1,99 +1,93 @@
-# 星铁每日自动化
+# 星铁日常助手
 
-一个面向《崩坏：星穹铁道》的个人自动化项目：在用户授权的账号上，先实现**稳定、幂等、可恢复**的每日例行，再逐步研究角色养成规划、全地图探索清图与高难副本冲分，并把经过实机验证的经验沉淀成可复用的规则与流程。
+一个面向《崩坏：星穹铁道》的个人实验项目：在用户授权的账号上，从可审计的每日例行起步，把重复操作与可验证的决策逐步交给自动化，并沉淀为可复盘、可回归的游戏知识与工程约束。
 
-> **当前状态（2026-12-15）**：项目尚处初始化阶段，**没有正式自动化程序**。已由代理连续两轮实机完成每日（12-14、12-15 游戏日），均达到每日实训 500/500、五档奖励全领、委托领取、合成一次、消耗 120 开拓力。见[首次每日记录](docs/experience/2026-12-15-first-daily-run.md)、[晚间第二次记录](docs/experience/2026-12-15-evening-second-daily-run.md) 和[每日 playbook](docs/playbooks/daily.md)。
+> **当前状态（2026-12-16）**：处于知识基线＋手工实机验证阶段，**尚无游戏自动化运行时代码**。代理已手工连续完成 12-14、12-15 两个游戏日的日常；另做过可领奖励清扫与星琼小活动实测。现在增加了面向后续开发的架构边界、迭代账本与确定性文档检查。
+
+## 先看哪里
+
+- 新上下文/智能体：先读 [AGENTS.md](AGENTS.md)（短入口、目标与硬边界），再按任务从 [文档地图](docs/README.md) 选路。
+- 想了解架构和迭代：读 [系统架构](docs/architecture.md)、[迭代方法](docs/iteration.md) 与 [候选池](docs/backlog.md)。
+- 想实际做一天日常：读 [每日 playbook](docs/playbooks/daily.md)（手工流程）。
 
 ## 当前进展
 
-- 建立协作约定：[AGENTS.md](AGENTS.md)（目标、边界、消费护栏、完成判定、经验分层）。
-- 连续两轮实机跑通日常主流程，校正了资料站与当前版本的数值差异，并沉淀首版[每日 playbook](docs/playbooks/daily.md)。
-- 将社区角色数据仓库 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 登记为 `third_party/StarRailRes` Git submodule，锁定 4.7 快照 `03907e79`，便于后续查询角色基础数值、技能倍率、行迹、星魂等。
-- 记录两轮原始截图与实机观察，作为后续自动化的回归基线。
-- 完成一次可领奖励清扫：邮件、貘狸通信福利、战令免费奖励、循星归程通用奖励、开场签到与装饰奖励、成就奖励已领取；高价值自选奖励保留给用户决定，详见[可领奖励清扫记录](docs/experience/2026-12-15-claimable-rewards-sweep.md)。
-- 星琼小活动实测：完成锋芒崭露的星神★阿哈试用并领取星琼 ×20；黄泉试用提示禁止自动且手动未通关，其余长线/手动活动盘点后保留，详见[角色试用实测](docs/experience/2026-12-15-character-trial-jade.md)。
+- 两轮手工实机跑通日常：500/500 活跃度、五档奖励、委托、一次计划内合成、消耗 120 主开拓力；记录见 [首轮](docs/experience/2026-12-15-first-daily-run.md) 和 [第二轮](docs/experience/2026-12-15-evening-second-daily-run.md)。据此形成首版手工 [daily playbook](docs/playbooks/daily.md)。
+- 做过一次已获得奖励清扫，并保留用户选择型奖励：邮件、貘狸福利、战令免费奖励、回归通用奖励、开场签到/外观、成就等，详见[清扫记录](docs/experience/2026-12-15-claimable-rewards-sweep.md)。
+- 试过星琼小活动：完成星神★阿哈试用并领取星琼 ×20；黄泉试用禁止自动且手动未通关。完整经历与投入产出见[角色试用实测](docs/experience/2026-12-15-character-trial-jade.md)。
+- 从“不断追加经验”改为有归属的信息架构：短入口 `AGENTS.md`、L1 游戏事实、L2 做法、L3 原始经验、在飞迭代账本和候选池各有单一职责。
+- 加入标准库实现的文档传感器与检查器回归测试：`scripts/check_repo.py`、`tests/test_check_repo.py`；提供 pre-commit 与 GitHub Actions 作为本地/远端兜底。检查只守护仓库约定，不等同于游戏行为正确。
 
 ## 目标与边界
 
-**先做好的核心闭环**
+**先做好的核心闭环**：每日实训达到 500 并领完可达奖励 → 及时收委托且保持继续累积 → 按计划消耗 120 主开拓力 → 产出前后状态与终态证据。刷本去向、区服/时区、可消耗资源尚未完全确认，实现前必须由显式配置决定。
 
-1. 领取每日实训达 500 活跃度，并领取所有可领档位。
-2. 领取已累积的委托奖励，保持委托槽位继续累积。
-3. 按配置消耗开拓力（当前版本每日实训需 120 点），默认不购买体力。
-4. 输出可验证的运行结果：改了什么、消耗了什么、证据在哪里、失败时停在哪一步。
+**后续方向**：角色养成规划（只建议，不自动消费）、全地图探索补漏、高难副本配队/排轴。先做只读观察与干跑，再按 [自主性等级](docs/architecture.md#5-自主性逐步升级) 晋级；不跳级写“全自动”。
 
-**后续研究与攻克方向（不是放弃项）**
-
-- **养成规划**：角色、光锥、遗器、行迹的培养优先级，配装、配队与资源分配；只做规划，不自动抽卡或越权消费。
-- **全地图探索清图**：宝箱、谜题、支线、收集的识别、路线规划与查漏补缺。
-- **高难副本冲分**：忘却之庭、虚构叙事、末日幻影、异相仲裁等高难内容的配队、构筑、排轴与挑战策略。
-
-这些方向当前未纳入 MVP，但属于后续迭代要研究攻克的目标；涉及资源消耗、抽卡、购买的动作仍须遵循安全护栏与用户明确授权。
-
-**默认不做**
-
-- 抽卡、充值、购买、分解或出售高价值物品。
-- 未经配置允许的后备开拓力、燃料、助燃券、深度沉浸器消耗。
-- 绕过验证码、反作弊或管理员权限确认；游戏与自动化环境的管理员权限是后续必须正视的工程约束。
-
-完整约束见 [AGENTS.md](AGENTS.md)。
+**默认不做**：抽卡/跃迁、充值/购买、商店兑换、分解/出售、用星琼换体力、消耗稀有素材、游戏外社区签到及任何绕过正常客户端的操作。完整红线与用户待确认项见 [AGENTS.md](AGENTS.md)。
 
 ## 项目结构
 
 ```text
 .
-├── AGENTS.md                         # 协作总入口与规则（入库）
-├── README.md                         # 本文件（入库）
-├── .gitignore                        # 忽略本地敏感运行产物与常见开发垃圾
-├── .gitmodules                       # 第三方子模块地址与配置（入库）
+├── AGENTS.md                 # 短入口：目标、硬边界、最少工作协议、导航
+├── README.md                 # 人类入口与本轮进展
 ├── docs/
-│   ├── playbooks/
-│   │   └── daily.md                  # 已连续两轮验证的每日流程（入库）
-│   └── experience/                   # 按日期记录实机经验（自写部分入库）
-│       ├── 2026-12-15-first-daily-run.md
-│       └── 2026-12-15-evening-second-daily-run.md
-├── third_party/
-│   └── StarRailRes/                  # 第三方 Git submodule：只入库 commit 指针，不复制数据
-├── artifacts/                        # 运行截图/日志，含 UID，仅本地保留
-└── src/  tests/  config/             # 规划中，尚无正式代码
+│   ├── README.md             # 完整文档地图与阅读路线（由检查器防漏）
+│   ├── architecture.md       # 运行时边界、不变量、自主升级阶梯
+│   ├── iteration.md          # 证据阶梯、三环反馈、自改边界、质量基线
+│   ├── backlog.md            # 候选改进/停放项（不是已完成承诺）
+│   ├── iterations/           # active / completed 迭代账本与模板
+│   ├── game/                 # L1 带日期/版本/来源的稳定游戏事实
+│   ├── playbooks/            # L2 经重复实机验证的做法
+│   └── experience/           # L3 按日期沉淀的实机观察
+├── scripts/check_repo.py     # 纯标准库仓库传感器（地图/链接/隐私/迭代状态）
+├── tests/                    # 检查器自身的回归测试
+├── .githooks/pre-commit      # 本地提前反馈（需显式启用）
+├── .github/workflows/        # 每次 push/PR 的远端文档门禁
+├── artifacts/                # 原始运行证据，含账号信息，仅本地保留（忽略）
+└── third_party/StarRailRes/  # 第三方数据 submodule，只存上游 commit 指针
 ```
 
-知识文档按 `docs/game/`、`docs/playbooks/`、`docs/experience/` 分层，约定见 AGENTS.md 第 6 节。
+历史实机文档中的 `artifacts/` 链接只在保留原图的机器上有效；公开仓库不含这些图。
 
-## 快速开始
+## 快速开始与验证
 
-当前没有“一键运行日常”的入口；现阶段先阅读 [AGENTS.md](AGENTS.md)、[每日 playbook](docs/playbooks/daily.md) 和[首轮实机记录](docs/experience/2026-12-15-first-daily-run.md)。
+先读 [文档地图](docs/README.md)。仓库检查只依赖 Python 3.11+ 标准库，在仓库根目录执行：
 
-`StarRailRes` 是独立维护的第三方数据依赖，以 Git submodule 固定上游 commit，主仓库只记录子模块地址和 commit 指针，不复制它约 2.15 GiB 的文件内容。全新克隆可用浅子模块模式：
+```powershell
+python scripts/check_repo.py
+python -m unittest discover -s tests -v
+git config core.hooksPath .githooks   # 可选：启用本地 pre-commit；CI 不依赖它
+```
+
+检查通过后的交付仍须区分：实机已验证 / 仅文档或资料 / 尚未验证。游戏操作还没有可运行入口，不要从包含坐标的手工记录里直接编造一个自动脚本。
+
+## 第三方数据依赖
+
+`StarRailRes` 是独立维护的第三方数据仓库，以 Git submodule 固定上游 commit `03907e79`（2026-12-15 核验，标注 AGPL-3.0）。主仓库只记录地址和 commit，不复制其约 2.15 GiB 的文件；它是只读参考，不并入项目自有知识或执行路径。
+
+全新克隆可浅拉取子模块；主仓库已克隆时执行第二条：
 
 ```powershell
 git clone --recurse-submodules --shallow-submodules https://github.com/huicongyao/DSH-Hokai-StarRail.git
-```
-
-已经克隆主仓库、尚未拉取子模块时：
-
-```powershell
 git submodule update --init --recursive
 ```
 
-中文查询数据位于 `third_party/StarRailRes/index_min/cn/`，可先从 `characters.json` 查角色 ID，再关联技能、行迹、星魂与基础数值文件。
+中文查询数据位于 `third_party/StarRailRes/index_min/cn/`；使用和再分发遵循上游许可。
 
 ## 哪些文件进 Git
 
 | 内容 | 是否入库 | 说明 |
 | --- | --- | --- |
-| `AGENTS.md`、`README.md`、`.gitignore`、`.gitmodules` | 是 | 小型、自写、无账号敏感信息 |
-| `docs/` 下自写规则与实机记录 | 是 | 文字经验可审查、可回溯；注意不写 UID、昵称、凭据 |
-| `third_party/StarRailRes/` | 仅子模块指针 | Git submodule 固定上游 commit `03907e79`；主仓库不保存约 2.15 GiB 的文件内容，使用时需初始化子模块；上游标注 AGPL-3.0 |
-| `artifacts/` 原始截图/日志 | 否，已忽略 | 截图含 UID、昵称或好友信息，只留本地；公开前必须脱敏 |
-| `src/`、`tests/`、配置模板、依赖清单（以后新增） | 是 | 只提交自写源码、测试与**不含密钥**的示例配置 |
-| `.env`、凭据、Cookie/Token、运行状态、缓存与依赖目录 | 否 | 由 `.gitignore` 兜底 |
-
-由于原始截图不入库，[首轮实机记录](docs/experience/2026-12-15-first-daily-run.md)中的 `artifacts/` 链接只在保留本地截图的机器上有效。
+| `AGENTS.md`、`README.md`、`docs/` 自写文档、脚本/测试/钩子 | 是 | 小、可审查、无账号敏感信息；正文不写 UID、昵称、凭据 |
+| `third_party/StarRailRes/` | 仅子模块指针 | 固定上游 commit；不复制上游文件内容 |
+| `artifacts/` 原始截图/日志 | 否，已忽略 | 可能含 UID、昵称、好友信息；仅本地证据，公开前必须脱敏 |
+| `.env`、凭据、运行状态、缓存与依赖目录 | 否 | 由 `.gitignore` 兜底；运行账本未来放仓库外或忽略目录 |
 
 ## 许可说明
 
-本项目目前是个人实验项目，**尚未为本项目自有代码选定开源许可证**；对外发布前需要补充许可证并评估第三方许可。
+本项目目前是个人实验项目，**尚未为本项目自有代码选定开源许可证**；对外发布前需补充许可证并评估第三方许可。
 
-- StarRailRes 为其作者维护的上游数据仓库，仓库标注 AGPL-3.0，保留其 LICENSE 与来源说明。
+- StarRailRes 为其作者维护的上游数据仓库，保留其 LICENSE 与来源说明。
 - 《崩坏：星穹铁道》的游戏内容、素材与商标权利归其权利人所有；本项目与米哈游无关联。

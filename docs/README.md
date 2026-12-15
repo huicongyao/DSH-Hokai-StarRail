@@ -1,0 +1,59 @@
+# 文档地图
+
+先读根 [AGENTS.md](../AGENTS.md) 的硬边界，再按当前任务走一条最短路径；不必一次读完全部。`scripts/check_repo.py` 会机械检查本页是否漏链 `docs/` 下的 Markdown。
+
+## 按任务选入口
+
+| 我现在要… | 从这里开始 | 再读 |
+| --- | --- | --- |
+| 了解项目目标和现状 | [根 README](../README.md) | [架构](architecture.md)、[迭代方法](iteration.md) |
+| 今天实际执行每日流程 | [每日 playbook](playbooks/daily.md) | [每日基线](game/daily-baseline.md)、[第二轮实机记录](experience/2026-12-15-evening-second-daily-run.md) |
+| 核对游戏规则/数值/术语 | [游戏概览](game/overview.md) | [每日基线](game/daily-baseline.md)；限时规则查经验，不当稳定常数 |
+| 计划下一项改进 | [候选池](backlog.md) | [迭代流程](iterations/README.md)、[方法](iteration.md)；先在此登记/归档 active |
+| 修改系统边界或加代码 | [系统架构](architecture.md) | [迭代方法](iteration.md)、[AGENTS 硬边界](../AGENTS.md) |
+| 复盘某次实机/失败 | [迭代账本](iterations/README.md) | 对应日期 `experience/`；不要只读成功摘要 |
+
+## 层级与权威顺序
+
+1. **实机当前可见状态、官方当期公告**是事实最高优先级；文档过期时先记录并停止危险动作，再修订。
+2. **根 [AGENTS.md](../AGENTS.md)**：北极星、硬边界、工作入口；保持短小，只指向下层，不放任务流水账或整张数值表。
+3. **[docs/architecture.md](architecture.md)**：系统责任边界、不可违反的运行时不变量、自主性升级门槛；当前是设计基线，不是已实现声明。
+4. **[docs/iteration.md](iteration.md)**：证据阶梯、迭代协议、验收、自改边界与垃圾回收；过程账本在 `iterations/`，候选优先在 `backlog.md`。
+5. **L1 事实 `game/`**：稳定规则、数值、术语，带核验日期/版本/区服/来源。[overview](game/overview.md) · [daily-baseline](game/daily-baseline.md)。
+6. **L2 做法 `playbooks/`**：经重复实机验证的可执行流程、停止条件、完成判定。目前只有 [daily](playbooks/daily.md)（手工流程，未代码化）。
+7. **L3 一手经验 `experience/`**：带日期原始观察/异常；允许不确定，不自动升格成事实。
+8. **运行产物 `artifacts/`**：本地证据，含账号信息，不入 Git；文档中出现该目录链接仅在本机有效。
+
+## 目录清单
+
+### 架构、迭代与状态
+
+- [architecture.md](architecture.md)：目标运行时分层、数据语义、不变量、自主级别 A0–A5。
+- [iteration.md](iteration.md)：三环反馈、E0–E3 证据、Fresh Context、外环故障改进与质量基线。
+- [backlog.md](backlog.md)：下一步候选与不做清单。
+- [iterations/README.md](iterations/README.md)：迭代账本规则、机械检查入口。
+- [iterations/_template.md](iterations/_template.md)：新计划模板（不是 active）。
+- [iterations/completed/2026-12-16-harness-bootstrap.md](iterations/completed/2026-12-16-harness-bootstrap.md)：HSR-001 本轮改动的预测、验收、结果与遗留风险。
+
+### L1 游戏事实
+
+- [game/overview.md](game/overview.md)：游戏类型、核心循环、节奏、术语。
+- [game/daily-baseline.md](game/daily-baseline.md)：每日实训任务/奖励、委托/体力规则、常见误判、来源。
+
+### L2 手工 playbook
+
+- [playbooks/daily.md](playbooks/daily.md)：已验证两轮的手工日常路线、默认资源策略、失败处理和完成判定。
+
+### L3 实机经验（本地证据链接仅本机有效）
+
+- [experience/2026-12-15-first-daily-run.md](experience/2026-12-15-first-daily-run.md)：凌晨首次跑通 500 路线，纠正 Wiki 活跃度数值。
+- [experience/2026-12-15-evening-second-daily-run.md](experience/2026-12-15-evening-second-daily-run.md)：晚间复验、瞬时网络错误、稳定性备注。
+- [experience/2026-12-15-claimable-rewards-sweep.md](experience/2026-12-15-claimable-rewards-sweep.md)：邮箱/福利/战令/归程/开场礼/成就领取明细与选择型奖励边界。
+- [experience/2026-12-15-character-trial-jade.md](experience/2026-12-15-character-trial-jade.md)：角色试用与星琼小活动实测；仅阿哈试用领到 20 星琼，记录耗时和未完成项。
+
+## 放入哪一层
+
+- 稳定的“游戏是什么/规则数值是什么”→ `game/`；可重复的“看到什么就做什么、如何证明完成”→ `playbooks/`；一次实机/异常/复盘→ `experience/`。
+- 正在改什么、为什么改、预测和结果→ `iterations/`；未选中的改进想法→ `backlog.md`。不要在多个地方复制整张流程图或计数。
+- 原始截图/日志→ `artifacts/`（忽略）；可复现的最小测试夹具如需入库必须脱敏、无账号信息，并单独评审。
+- 需要改变架构/安全边界，先修订对应文档并取得用户授权；不要借“文档重构”改宽护栏。
