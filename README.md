@@ -11,6 +11,7 @@
 - 将社区角色数据仓库 [Mar-7th/StarRailRes](https://github.com/Mar-7th/StarRailRes) 登记为 `third_party/StarRailRes` Git submodule，锁定 4.7 快照 `03907e79`，便于后续查询角色基础数值、技能倍率、行迹、星魂等。
 - 记录两轮原始截图与实机观察，作为后续自动化的回归基线。
 - 完成一次可领奖励清扫：邮件、貘狸通信福利、战令免费奖励、循星归程通用奖励、开场签到与装饰奖励、成就奖励已领取；高价值自选奖励保留给用户决定，详见[可领奖励清扫记录](docs/experience/2026-12-15-claimable-rewards-sweep.md)。
+- 星琼小活动实测：完成锋芒崭露的星神★阿哈试用并领取星琼 ×20；黄泉试用提示禁止自动且手动未通关，其余长线/手动活动盘点后保留，详见[角色试用实测](docs/experience/2026-12-15-character-trial-jade.md)。
 
 ## 目标与边界
 
