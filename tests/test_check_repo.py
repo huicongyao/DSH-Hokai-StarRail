@@ -79,7 +79,9 @@ class CheckRepoTests(unittest.TestCase):
         self.assertIn("iterations", self.failed_checks())
 
     def test_uid_value_is_rejected_without_echoing_it(self) -> None:
-        fake_uid = "123456789"
+        # Assemble at runtime so even a fake standalone account-looking number
+        # never appears in tracked text or gets copied as a real identifier.
+        fake_uid = "12345" + "6789"
         path = self.root / "docs" / "game" / "overview.md"
         path.write_text(path.read_text(encoding="utf-8") + "\nUID: " + fake_uid + "\n", encoding="utf-8")
         privacy_issues = [issue for name, issues in CHECK_REPO.run_checks(self.root) if name == "privacy" for issue in issues]
