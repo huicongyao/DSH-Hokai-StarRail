@@ -25,6 +25,13 @@ class CheckRepoTests(unittest.TestCase):
         self._tmp = tempfile.TemporaryDirectory()
         self.root = Path(self._tmp.name) / "repo"
         shutil.copytree(SOURCE_ROOT, self.root, ignore=IGNORE)
+        # Git does not track empty directories. A fresh CI checkout therefore
+        # has no docs/iterations/active/ while a developer work tree may keep
+        # one after its last plan is archived. Always reproduce the checkout
+        # shape so a passing local suite cannot rely on that untracked state.
+        active_dir = self.root / "docs" / "iterations" / "active"
+        if active_dir.is_dir() and not any(active_dir.iterdir()):
+            active_dir.rmdir()
 
     def tearDown(self) -> None:
         self._tmp.cleanup()
@@ -52,6 +59,8 @@ class CheckRepoTests(unittest.TestCase):
         self.assertIn("docs-map", self.failed_checks())
 
     def test_multiple_active_iterations_are_rejected(self) -> None:
+        active_dir = self.root / "docs" / "iterations" / "active"
+        active_dir.mkdir(parents=True, exist_ok=True)
         for suffix in ("first", "second"):
             plan = "\n".join(
                 [
@@ -69,7 +78,7 @@ class CheckRepoTests(unittest.TestCase):
                     "",
                 ]
             )
-            (self.root / "docs" / "iterations" / "active" / f"2026-12-16-{suffix}.md").write_text(plan, encoding="utf-8")
+            (active_dir / f"2026-12-16-{suffix}.md").write_text(plan, encoding="utf-8")
         self.assertIn("iterations", self.failed_checks())
 
     def test_completed_plan_requires_result(self) -> None:
