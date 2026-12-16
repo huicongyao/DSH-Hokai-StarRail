@@ -43,7 +43,7 @@
 
 ### L2 手工 playbook
 
-- [playbooks/daily.md](playbooks/daily.md)：已验证两轮的手工日常路线、默认资源策略、失败处理和完成判定。
+- [playbooks/daily.md](playbooks/daily.md)：已连续三轮实机验证的手工日常路线、默认资源策略、失败处理和完成判定。
 
 ### L3 实机经验（本地证据链接仅本机有效）
 
@@ -51,6 +51,8 @@
 - [experience/2026-12-15-evening-second-daily-run.md](experience/2026-12-15-evening-second-daily-run.md)：晚间复验、瞬时网络错误、稳定性备注。
 - [experience/2026-12-15-claimable-rewards-sweep.md](experience/2026-12-15-claimable-rewards-sweep.md)：邮箱/福利/战令/归程/开场礼/成就领取明细与选择型奖励边界。
 - [experience/2026-12-15-character-trial-jade.md](experience/2026-12-15-character-trial-jade.md)：角色试用与星琼小活动实测；仅阿哈试用领到 20 星琼，记录耗时和未完成项。
+- [experience/2026-12-16-third-daily-run.md](experience/2026-12-16-third-daily-run.md)：第三次日常（12-16）：初始200已有两项，合成+12次藏珍之蕾，最终500全档；本轮新增星琼40、成就5、第7天专票6。
+- [experience/2026-12-16-jade-source-inventory.md](experience/2026-12-16-jade-source-inventory.md)：当期活动星琼来源、公开攻略难度/耗时估计、千星城与翁法罗斯逐区宝箱实机计数；标注未盘完的旧地图，是部分清单不是全量完成证明。
 
 ### 参考资料与第三方数据
 
