@@ -59,7 +59,8 @@
 - [experience/2026-12-17-character-trials-danheng-jingyuan.md](experience/2026-12-17-character-trials-danheng-jingyuan.md)：丹恒·饮月、景元固定试用可自动通关并各实际领取星琼20（当日累计105）；记录景元初试未进战、重试沿中央W进战成功及两段式领礼盒经验。
 - [experience/2026-12-17-fameroad-grade-a.md](experience/2026-12-17-fameroad-grade-a.md)：成名之路生物制品用四名活动试用角色临时编队，自动打完预热带三增益、决赛A级击穿×402，实领星琼100；退出后常驻队伍未改。附“主权选择/执行选择”边界实践。
 - [experience/2026-12-18-fameroad-inverse-equation.md](experience/2026-12-18-fameroad-inverse-equation.md)：12-18凌晨（仍12-17游戏日）逆归方程改用该关四名忆灵试用角色，全自动S级击穿×655，实领星琼100及S档材料；这是当时第二关、余三关后续见下条；最终累计见最终记录。
-- [experience/2026-12-18-fameroad-remaining-three.md](experience/2026-12-18-fameroad-remaining-three.md)：成名之路主播战争A385、深层梦魇B296（重试B266）、失控玩具S1046；五关全部通关、实领470/预览500。深层A档30与秀场明星4/5未得，坦诚保留缺口；该游戏日最终575、本轮累计740。
+- [experience/2026-12-18-fameroad-remaining-three.md](experience/2026-12-18-fameroad-remaining-three.md)：成名之路主播战争A385、失控玩具S1046及深层梦魇补A前阶段B296/266/230的过程证据；阶段性470/500已被补A结果取代，保留原始复盘。
+- [experience/2026-12-18-deep-nightmare-sustain-fix.md](experience/2026-12-18-deep-nightmare-sustain-fix.md)：读清三增益、核验职责后重置本关预热、以第五名护盾试用位替换一名辅助；全队2067盾血线稳定，自动+左加速A348，实领30星琼及秀场5/5命运的足迹；活动星琼500全齐、当日605、本轮770。
 
 ### 参考资料与第三方数据
 
