@@ -55,7 +55,7 @@
 - [experience/2026-12-16-jade-source-inventory.md](experience/2026-12-16-jade-source-inventory.md)：当期活动星琼来源、公开攻略难度/耗时估计、千星城与翁法罗斯逐区宝箱实机计数；标注未盘完的旧地图，是部分清单不是全量完成证明。
 - [experience/2026-12-16-cooking-kitchen-live-attempt.md](experience/2026-12-16-cooking-kitchen-live-attempt.md)：欢闹厨房完整实测：官方CUA校准、配方/数值/失败教训，最终纯官方时序**通关1-1（495/400）**并花500活动币升级水果设备；记录1-2目标800尚未完成及尚未领星琼。
 - [playbooks/cooking-kitchen-official-cua.md](playbooks/cooking-kitchen-official-cua.md)：从已成功的1-1提取官方CUA权限前提、精确动作/等待表、站位陷阱、升级成本与下次Harness状态门控方案；明确标注1-2未验证。
-- [experience/2026-12-17-daily-and-cooking.md](experience/2026-12-17-daily-and-cooking.md)：12-17每日从0到500，实际新领星琼60；厨房1-2目标800验证升级后热键并做出/卖出新餐，最终280/800，定位多备餐槽拖拽漏单与混合订单。
+- [experience/2026-12-17-daily-and-cooking.md](experience/2026-12-17-daily-and-cooking.md)：12-17每日从0到500，实际新领星琼60；厨房1-2目标800验证升级后热键和价格表，多次尝试最高495/800、3位；记录无反馈单宏为何仍不足及库存/站位教训。
 
 ### 参考资料与第三方数据
 
