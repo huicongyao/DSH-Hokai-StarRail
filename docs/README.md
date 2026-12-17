@@ -58,6 +58,7 @@
 - [experience/2026-12-17-daily-and-cooking.md](experience/2026-12-17-daily-and-cooking.md)：12-17每日从0到500、另实领成就5，累计新增星琼65；厨房1-2目标800验证升级后热键和价格表，多次尝试最高495/800、3位；记录无反馈单宏为何仍不足及库存/站位教训。
 - [experience/2026-12-17-character-trials-danheng-jingyuan.md](experience/2026-12-17-character-trials-danheng-jingyuan.md)：丹恒·饮月、景元固定试用可自动通关并各实际领取星琼20（当日累计105）；记录景元初试未进战、重试沿中央W进战成功及两段式领礼盒经验。
 - [experience/2026-12-17-fameroad-grade-a.md](experience/2026-12-17-fameroad-grade-a.md)：成名之路生物制品用四名活动试用角色临时编队，自动打完预热带三增益、决赛A级击穿×402，实领星琼100；退出后常驻队伍未改。附“主权选择/执行选择”边界实践。
+- [experience/2026-12-18-fameroad-inverse-equation.md](experience/2026-12-18-fameroad-inverse-equation.md)：12-18凌晨（仍12-17游戏日）逆归方程改用该关四名忆灵试用角色，全自动S级击穿×655，实领星琼100及S档材料；两关共200，总当日305、本轮累计470；余三关未打。
 
 ### 参考资料与第三方数据
 
