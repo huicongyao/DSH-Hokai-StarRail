@@ -9,6 +9,7 @@
 | 了解项目目标和现状 | [根 README](../README.md) | [架构](architecture.md)、[迭代方法](iteration.md) |
 | 今天实际执行每日流程 | [每日 playbook](playbooks/daily.md) | [每日基线](game/daily-baseline.md)、[第二轮实机记录](experience/2026-12-15-evening-second-daily-run.md) |
 | 核对游戏规则/数值/术语 | [游戏概览](game/overview.md) | [每日基线](game/daily-baseline.md)；限时规则查经验，不当稳定常数 |
+| 打高难PVE/理解配队与机制 | [机制门禁](playbooks/pve-mechanism-review.md) | [战斗宏观地图：命途/定位/技能/星魂](game/combat-roles-and-kits.md)；具体数值读当期游戏内技能 |
 | 查第三方 StarRailRes 存了什么、版本/许可是什么 | [StarRailRes 数据清单](reference/starrailres.md) | 上游 `third_party/StarRailRes/README.md`；先确认固定 commit 未升级 |
 | 计划下一项改进 | [候选池](backlog.md) | [迭代流程](iterations/README.md)、[方法](iteration.md)；先在此登记/归档 active |
 | 修改系统边界或加代码 | [系统架构](architecture.md) | [迭代方法](iteration.md)、[AGENTS 硬边界](../AGENTS.md) |
@@ -40,10 +41,12 @@
 
 - [game/overview.md](game/overview.md)：游戏类型、核心循环、节奏、术语。
 - [game/daily-baseline.md](game/daily-baseline.md)：每日实训任务/奖励、委托/体力规则、常见误判、来源。
+- [game/combat-roles-and-kits.md](game/combat-roles-and-kits.md)：4.7的9命途、属性与队伍职责、技能组观察维度、行迹/光锥/遗器/星魂宏观区别；不含倍率、强度榜或养成建议。
 
 ### L2 手工 playbook
 
 - [playbooks/daily.md](playbooks/daily.md)：已连续三轮实机验证的手工日常路线、默认资源策略、失败处理和完成判定。
+- [playbooks/pve-mechanism-review.md](playbooks/pve-mechanism-review.md)：高难PVE开打前机制卡、实战健康检查、失败根因分类与单变量重试规则；由深层梦魇B→A348部分验证。
 
 ### L3 实机经验（本地证据链接仅本机有效）
 
