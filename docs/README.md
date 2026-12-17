@@ -57,7 +57,7 @@
 - [playbooks/cooking-kitchen-official-cua.md](playbooks/cooking-kitchen-official-cua.md)：从已成功的1-1提取官方CUA权限前提、精确动作/等待表、站位陷阱、升级成本与下次Harness状态门控方案；明确标注1-2未验证。
 - [experience/2026-12-17-daily-and-cooking.md](experience/2026-12-17-daily-and-cooking.md)：12-17每日从0到500、另实领成就5，累计新增星琼65；厨房1-2目标800验证升级后热键和价格表，多次尝试最高495/800、3位；记录无反馈单宏为何仍不足及库存/站位教训。
 - [experience/2026-12-17-character-trials-danheng-jingyuan.md](experience/2026-12-17-character-trials-danheng-jingyuan.md)：丹恒·饮月、景元固定试用可自动通关并各实际领取星琼20（当日累计105）；记录景元初试未进战、重试沿中央W进战成功及两段式领礼盒经验。
-- [experience/2026-12-17-fameroad-lineup-gate.md](experience/2026-12-17-fameroad-lineup-gate.md)：成名之路生物制品实际评级条件；开始前需从试用/自有人物中选四名阵容，未替用户选角故未开战、无新增星琼。
+- [experience/2026-12-17-fameroad-lineup-gate.md](experience/2026-12-17-fameroad-lineup-gate.md)：成名之路生物制品实际评级条件；开始前需从试用/自有角色中选四名阵容，尚未开战、无新增星琼。附AGENTS“主权选择/执行选择”分层对临时活动配队的判断。
 
 ### 参考资料与第三方数据
 
