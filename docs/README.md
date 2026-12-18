@@ -69,7 +69,7 @@
 - [experience/2026-12-19-differential-universe-audit.md](experience/2026-12-19-differential-universe-audit.md)：差分宇宙只读审计：拟合23级400/800、18–23已领，25级才见星琼120；周期积分0/18000，3600/5400/12600分档；未开局、无消耗。
 - [experience/2026-12-19-differential-universe-first-run.md](experience/2026-12-19-differential-universe-first-run.md)：周期演算首局实打到4/17，天罚投票装置同谐3/3展开；结算拟合23→24、周期积分3600，一键领取实发星琼120＋深度沉浸器4，拟合24另领遗失晶块8。保留3/17暂离中间记录，未通关全17区。
 - [experience/2026-12-19-differential-universe-second-run.md](experience/2026-12-19-differential-universe-second-run.md)：第二局续打到2/17结算，积分累计5400、拟合24级200/800；实领5400档遗器残骸30并纠正“星琼30”误读，本轮无新增星琼。保留1/17暂离与续打经过。
-- [experience/2026-12-19-differential-universe-third-run.md](experience/2026-12-19-differential-universe-third-run.md)：第三局星空寓言家实际展开，完成3/17与4/17两件事件（守住底线、商店街不眨眼获胜），取得局内祝福与宇宙碎片；暂计解锁40/积分3600/拟合400，暂离重开确认进行中4/17，未入账。
+- [experience/2026-12-19-differential-universe-third-run.md](experience/2026-12-19-differential-universe-third-run.md)：第三局完成两个事件后实际击败第一位面首领，结算5/17、拟合24→25；领取25级奖励实发星琼120，周期积分到10800并发免费星轨通票等非星琼。
 
 ### 参考资料与第三方数据
 
