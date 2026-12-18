@@ -71,6 +71,7 @@
 - [experience/2026-12-19-differential-universe-second-run.md](experience/2026-12-19-differential-universe-second-run.md)：第二局续打到2/17结算，积分累计5400、拟合24级200/800；实领5400档遗器残骸30并纠正“星琼30”误读，本轮无新增星琼。保留1/17暂离与续打经过。
 - [experience/2026-12-19-differential-universe-third-run.md](experience/2026-12-19-differential-universe-third-run.md)：第三局完成两个事件后实际击败第一位面首领，结算5/17、拟合24→25；领取25级奖励实发星琼120，周期积分到10800并发免费星轨通票等非星琼。
 - [experience/2026-12-19-differential-universe-fourth-run.md](experience/2026-12-19-differential-universe-fourth-run.md)：第四局选天罚投票装置／敷衍面具·解，清两区2/17结算；积分到12600，实领周期档星琼105，拟合25级进度200/800。关闭星琼410/累计1210阶段口径。
+- [experience/2026-12-19-star-pet-event-opening.md](experience/2026-12-19-star-pet-event-opening.md)：星际幻宠乐园实际定位追踪、完成帕姆开场与随宠布置试用，进入洛洛教学；尚未到活动星琼档，无新增到账。
 
 ### 参考资料与第三方数据
 
