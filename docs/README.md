@@ -66,6 +66,7 @@
 - [experience/2026-12-18-deep-nightmare-sustain-fix.md](experience/2026-12-18-deep-nightmare-sustain-fix.md)：读清三增益、核验职责后重置本关预热、以第五名护盾试用位替换一名辅助；全队2067盾血线稳定，自动+左加速A348，实领30星琼及秀场5/5命运的足迹；活动星琼500全齐、当日605、本轮770。
 - [experience/2026-12-19-boundary-daily.md](experience/2026-12-19-boundary-daily.md)：跨04:00边界：12-18尾班每日抢到300/500实领30；12-19新日改走登录+体力+击杀+支援达500，合并星琼60；另新成就星琼5，今日65、累计865。
 - [experience/2026-12-19-erxiang-map-inventory.md](experience/2026-12-19-erxiang-map-inventory.md)：二相乐园客户端只读补盘：8个可选区域逐个读计数，合计39/191、缺152；纠正首版首屏漏读，强调混合计数不等于星琼。
+- [experience/2026-12-19-differential-universe-audit.md](experience/2026-12-19-differential-universe-audit.md)：差分宇宙只读审计：拟合23级400/800、18–23已领，25级才见星琼120；周期积分0/18000，3600/5400/12600分档；未开局、无消耗。
 
 ### 参考资料与第三方数据
 
