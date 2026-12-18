@@ -70,6 +70,7 @@
 - [experience/2026-12-19-differential-universe-first-run.md](experience/2026-12-19-differential-universe-first-run.md)：周期演算首局实打到4/17，天罚投票装置同谐3/3展开；结算拟合23→24、周期积分3600，一键领取实发星琼120＋深度沉浸器4，拟合24另领遗失晶块8。保留3/17暂离中间记录，未通关全17区。
 - [experience/2026-12-19-differential-universe-second-run.md](experience/2026-12-19-differential-universe-second-run.md)：第二局续打到2/17结算，积分累计5400、拟合24级200/800；实领5400档遗器残骸30并纠正“星琼30”误读，本轮无新增星琼。保留1/17暂离与续打经过。
 - [experience/2026-12-19-differential-universe-third-run.md](experience/2026-12-19-differential-universe-third-run.md)：第三局完成两个事件后实际击败第一位面首领，结算5/17、拟合24→25；领取25级奖励实发星琼120，周期积分到10800并发免费星轨通票等非星琼。
+- [experience/2026-12-19-differential-universe-fourth-run.md](experience/2026-12-19-differential-universe-fourth-run.md)：第四局选天罚投票装置／敷衍面具·解，清两区2/17结算；积分到12600，实领周期档星琼105，拟合25级进度200/800。关闭星琼410/累计1210阶段口径。
 
 ### 参考资料与第三方数据
 
