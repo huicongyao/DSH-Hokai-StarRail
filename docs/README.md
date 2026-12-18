@@ -67,6 +67,7 @@
 - [experience/2026-12-19-boundary-daily.md](experience/2026-12-19-boundary-daily.md)：跨04:00边界：12-18尾班每日抢到300/500实领30；12-19新日改走登录+体力+击杀+支援达500，合并星琼60；另新成就星琼5，今日65、累计865。
 - [experience/2026-12-19-erxiang-map-inventory.md](experience/2026-12-19-erxiang-map-inventory.md)：二相乐园客户端只读补盘：8个可选区域逐个读计数，合计39/191、缺152；纠正首版首屏漏读，强调混合计数不等于星琼。
 - [experience/2026-12-19-differential-universe-audit.md](experience/2026-12-19-differential-universe-audit.md)：差分宇宙只读审计：拟合23级400/800、18–23已领，25级才见星琼120；周期积分0/18000，3600/5400/12600分档；未开局、无消耗。
+- [experience/2026-12-19-differential-universe-first-run.md](experience/2026-12-19-differential-universe-first-run.md)：差分宇宙周期演算首次实际开打：难度V自动清3场、到3/17，选面具/惊世奇迹/方程/祝福与耀变构筑；暂离保存可续，局内暂计未结算、未新增星琼。
 
 ### 参考资料与第三方数据
 
