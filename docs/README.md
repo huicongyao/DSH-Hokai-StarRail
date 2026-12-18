@@ -64,10 +64,10 @@
 - [experience/2026-12-18-fameroad-inverse-equation.md](experience/2026-12-18-fameroad-inverse-equation.md)：12-18凌晨（仍12-17游戏日）逆归方程改用该关四名忆灵试用角色，全自动S级击穿×655，实领星琼100及S档材料；这是当时第二关、余三关后续见下条；最终累计见最终记录。
 - [experience/2026-12-18-fameroad-remaining-three.md](experience/2026-12-18-fameroad-remaining-three.md)：成名之路主播战争A385、失控玩具S1046及深层梦魇补A前阶段B296/266/230的过程证据；阶段性470/500已被补A结果取代，保留原始复盘。
 - [experience/2026-12-18-deep-nightmare-sustain-fix.md](experience/2026-12-18-deep-nightmare-sustain-fix.md)：读清三增益、核验职责后重置本关预热、以第五名护盾试用位替换一名辅助；全队2067盾血线稳定，自动+左加速A348，实领30星琼及秀场5/5命运的足迹；活动星琼500全齐、当日605、本轮770。
-- [experience/2026-12-19-boundary-daily.md](experience/2026-12-19-boundary-daily.md)：跨04:00边界：12-18尾班每日抢到300/500实领30；12-19新日改走登录+体力+击杀+支援达500，合并星琼60；另新成就星琼5，今日65、累计865。
+- [experience/2026-12-19-boundary-daily.md](experience/2026-12-19-boundary-daily.md)：跨04:00边界：12-18尾班每日抢到300/500实领30；12-19新日每日星琼60＋成就5；第8节追加差分宇宙实际到账120，最终当日185、累计985（未含其他未领）。
 - [experience/2026-12-19-erxiang-map-inventory.md](experience/2026-12-19-erxiang-map-inventory.md)：二相乐园客户端只读补盘：8个可选区域逐个读计数，合计39/191、缺152；纠正首版首屏漏读，强调混合计数不等于星琼。
 - [experience/2026-12-19-differential-universe-audit.md](experience/2026-12-19-differential-universe-audit.md)：差分宇宙只读审计：拟合23级400/800、18–23已领，25级才见星琼120；周期积分0/18000，3600/5400/12600分档；未开局、无消耗。
-- [experience/2026-12-19-differential-universe-first-run.md](experience/2026-12-19-differential-universe-first-run.md)：差分宇宙周期演算首次实际开打：难度V自动清3场、到3/17，选面具/惊世奇迹/方程/祝福与耀变构筑；暂离保存可续，局内暂计未结算、未新增星琼。
+- [experience/2026-12-19-differential-universe-first-run.md](experience/2026-12-19-differential-universe-first-run.md)：周期演算首局实打到4/17，天罚投票装置同谐3/3展开；结算拟合23→24、周期积分3600，一键领取实发星琼120＋深度沉浸器4，拟合24另领遗失晶块8。保留3/17暂离中间记录，未通关全17区。
 
 ### 参考资料与第三方数据
 
