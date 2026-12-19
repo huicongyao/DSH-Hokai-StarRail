@@ -71,7 +71,7 @@
 - [experience/2026-12-19-differential-universe-second-run.md](experience/2026-12-19-differential-universe-second-run.md)：第二局续打到2/17结算，积分累计5400、拟合24级200/800；实领5400档遗器残骸30并纠正“星琼30”误读，本轮无新增星琼。保留1/17暂离与续打经过。
 - [experience/2026-12-19-differential-universe-third-run.md](experience/2026-12-19-differential-universe-third-run.md)：第三局完成两个事件后实际击败第一位面首领，结算5/17、拟合24→25；领取25级奖励实发星琼120，周期积分到10800并发免费星轨通票等非星琼。
 - [experience/2026-12-19-differential-universe-fourth-run.md](experience/2026-12-19-differential-universe-fourth-run.md)：第四局选天罚投票装置／敷衍面具·解，清两区2/17结算；积分到12600，实领周期档星琼105，拟合25级进度200/800。关闭星琼410/累计1210阶段口径。
-- [experience/2026-12-19-star-pet-event-opening.md](experience/2026-12-19-star-pet-event-opening.md)：星际幻宠乐园开场/布置与碰碰赛实打；简单1/3/5胜档与困难1胜档各实发星琼100，共到账400；困难首局迷途兽/比格椰未胜，改泡泡（击杀额外回合）＋说怪话（团队加攻）后胜叽米·困难版，下一档困难2胜100进度1/2；5胜档命运的足迹1已更正图标误读星轨专票。
+- [experience/2026-12-19-star-pet-event-opening.md](experience/2026-12-19-star-pet-event-opening.md)：星际幻宠乐园开场/布置与碰碰赛实打；简单1/3/5胜档与困难1/2胜档各实发星琼100，共到账500，与该活动预览余量相符；困难用泡泡（连续击杀触发额外行动）＋说怪话（随机加攻/自保）连赢叽米与维利特困难版；困难3–5胜仅材料未领称号；5胜档命运的足迹1已更正图标误读。
 
 ### 参考资料与第三方数据
 
