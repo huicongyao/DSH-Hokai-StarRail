@@ -72,6 +72,7 @@
 - [experience/2026-12-19-differential-universe-third-run.md](experience/2026-12-19-differential-universe-third-run.md)：第三局完成两个事件后实际击败第一位面首领，结算5/17、拟合24→25；领取25级奖励实发星琼120，周期积分到10800并发免费星轨通票等非星琼。
 - [experience/2026-12-19-differential-universe-fourth-run.md](experience/2026-12-19-differential-universe-fourth-run.md)：第四局选天罚投票装置／敷衍面具·解，清两区2/17结算；积分到12600，实领周期档星琼105，拟合25级进度200/800。关闭星琼410/累计1210阶段口径。
 - [experience/2026-12-19-star-pet-event-opening.md](experience/2026-12-19-star-pet-event-opening.md)：星际幻宠乐园开场/布置与碰碰赛实打；简单1/3/5胜档与困难1/2胜档各实发星琼100，共到账500，与该活动预览余量相符；困难用泡泡（连续击杀触发额外行动）＋说怪话（随机加攻/自保）连赢叽米与维利特困难版；困难3–5胜仅材料未领称号；5胜档命运的足迹1已更正图标误读。
+- [experience/2026-12-19-conventional-memoirs-next-source.md](experience/2026-12-19-conventional-memoirs-next-source.md)：经旅情事记奖励进度进常时传略复核，星际幻宠100%完成剩0；选定反贪砖家（97%存档、预览剩余100休闲），读规则、追踪任务并传送到开拓之尾号；尚未开始小游戏，未新增到账。
 
 ### 参考资料与第三方数据
 
