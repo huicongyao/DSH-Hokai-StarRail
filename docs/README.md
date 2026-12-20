@@ -79,6 +79,7 @@
 - [experience/2026-12-20-pixel-plane-pro-league.md](experience/2026-12-20-pixel-plane-pro-league.md)：同日职业联赛解锁；用新卡带解锁灼烧机型赛道魔术，仍选钢铁凶兽开独立新局，开局6金装火力青春王/海螺号角/留玻璃弹子、检修区得物理破解器；首战小帅满血盾166大胜；尚无新职业积分结算。
 - [experience/2026-12-20-pixel-plane-pro-zone4.md](experience/2026-12-20-pixel-plane-pro-zone4.md)：职业联赛区段4续战；升级2星火力青春王、3星三角尺、3星核心与3星眼镜，黄桃罐头加速叠盾，满血3600击败咕咕王（盾3447、核心4541伤害），进入最终区段5；无新星琼结算。
 - [experience/2026-12-20-pixel-plane-pro-clear.md](experience/2026-12-20-pixel-plane-pro-clear.md)：职业联赛首通夺冠；区段5满血强化加10200HP，击败绯英结算17500积分→40500/50000，实际领取30000/40000星薪金合并弹窗星琼100；12-20本会话新增190、跨日弹窗证据1950。
+- [experience/2026-12-20-love-ghost-robot-opening.md](experience/2026-12-20-love-ghost-robot-opening.md)：像素飞机回查83%/余40；新追踪爱幽灵与机器人「真芯为你」，已传送到千星城海滨公园，只查看场景，尚无交互奖励/星琼。
 
 ### 参考资料与第三方数据
 
