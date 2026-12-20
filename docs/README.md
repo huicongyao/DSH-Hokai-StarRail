@@ -83,6 +83,7 @@
 - [experience/2026-12-20-boost-grand-prix-opening.md](experience/2026-12-20-boost-grand-prix-opening.md)：超限狂飙大奖赛入口核查；休闲剧情约1.5小时预览余200，任务千星城狂飙飞车需到P房找知更鸟/砂金；已经前往传送回海滨公园，尚未触发正式对白或到账。
 - [experience/2026-12-20-reward-track-recheck.md](experience/2026-12-20-reward-track-recheck.md)：晚间奖励轨审计；货币战争晋升0/800，5级星琼120仅预览；顶部红点实为归程签到，第3日200仍绑定永久光锥选择不代选，本轮无新增到账。
 - [experience/2026-12-20-differential-universe-reset-audit.md](experience/2026-12-20-differential-universe-reset-audit.md)：周期重置前约7h51；积分12600/18000、拟合25级200/800，26–30级与周期近期档不列星琼，未开新局无消耗。
+- [experience/2026-12-20-pixel-plane-achievement5.md](experience/2026-12-20-pixel-plane-achievement5.md)：像素飞机首次将核心装备升到3星解锁成就最终决战兵器，实际领取弹窗星琼5；12-20新增195、跨日弹窗证据1955。
 
 ### 参考资料与第三方数据
 
