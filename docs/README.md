@@ -87,6 +87,7 @@
 - [experience/2026-12-20-jinrenxiang-radio-achievements-audit.md](experience/2026-12-20-jinrenxiang-radio-achievements-audit.md)：为两项各5星琼的相声成就到金人巷夜市/上层/码头区实寻，公开攻略可参考但未出现台本话本F交互，未解锁不计账。
 - [experience/2026-12-20-conventional-memoirs-bar-search.md](experience/2026-12-20-conventional-memoirs-bar-search.md)：反贪砖家存档入口仍先走任务找砂金；已传开拓之尾号并进入酒吧区，误触黛博拉可选闲聊后退出，未开小游戏或领星琼100。
 - [experience/2026-12-20-huangquan-trial-clear20.md](experience/2026-12-20-huangquan-trial-clear20.md)：黄泉试用首轮失败重置后第二轮秘技捷径＋自动战斗通关，活动页实领星琼20；通关另解锁成就肠胃清道夫再领星琼5；12-20新增220、跨日弹窗证据1980。
+- [experience/2026-12-20-astropolis-achievement-leads.md](experience/2026-12-20-astropolis-achievement-leads.md)：千星城低成本成就外部线索盘点（打沙堡、踢沙滩排球、读姓名卡、四故人重逢等），仅待验证路线，未触发不计账。
 
 ### 参考资料与第三方数据
 
