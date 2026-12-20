@@ -86,6 +86,7 @@
 - [experience/2026-12-20-pixel-plane-achievement5.md](experience/2026-12-20-pixel-plane-achievement5.md)：像素飞机首次将核心装备升到3星解锁成就最终决战兵器，实际领取弹窗星琼5；12-20新增195、跨日弹窗证据1955。
 - [experience/2026-12-20-jinrenxiang-radio-achievements-audit.md](experience/2026-12-20-jinrenxiang-radio-achievements-audit.md)：为两项各5星琼的相声成就到金人巷夜市/上层/码头区实寻，公开攻略可参考但未出现台本话本F交互，未解锁不计账。
 - [experience/2026-12-20-conventional-memoirs-bar-search.md](experience/2026-12-20-conventional-memoirs-bar-search.md)：反贪砖家存档入口仍先走任务找砂金；已传开拓之尾号并进入酒吧区，误触黛博拉可选闲聊后退出，未开小游戏或领星琼100。
+- [experience/2026-12-20-huangquan-trial-clear20.md](experience/2026-12-20-huangquan-trial-clear20.md)：黄泉试用首轮失败重置后第二轮秘技捷径＋自动战斗通关，活动页实领星琼20；12-20新增215、跨日弹窗证据1975。
 
 ### 参考资料与第三方数据
 
