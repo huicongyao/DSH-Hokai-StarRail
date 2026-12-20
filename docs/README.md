@@ -84,6 +84,7 @@
 - [experience/2026-12-20-reward-track-recheck.md](experience/2026-12-20-reward-track-recheck.md)：晚间奖励轨审计；货币战争晋升0/800，5级星琼120仅预览；顶部红点实为归程签到，第3日200仍绑定永久光锥选择不代选，本轮无新增到账。
 - [experience/2026-12-20-differential-universe-reset-audit.md](experience/2026-12-20-differential-universe-reset-audit.md)：周期重置前约7h51；积分12600/18000、拟合25级200/800，26–30级与周期近期档不列星琼，未开新局无消耗。
 - [experience/2026-12-20-pixel-plane-achievement5.md](experience/2026-12-20-pixel-plane-achievement5.md)：像素飞机首次将核心装备升到3星解锁成就最终决战兵器，实际领取弹窗星琼5；12-20新增195、跨日弹窗证据1955。
+- [experience/2026-12-20-jinrenxiang-radio-achievements-audit.md](experience/2026-12-20-jinrenxiang-radio-achievements-audit.md)：为两项各5星琼的相声成就到金人巷夜市/上层/码头区实寻，公开攻略可参考但未出现台本话本F交互，未解锁不计账。
 
 ### 参考资料与第三方数据
 
