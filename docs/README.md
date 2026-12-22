@@ -89,6 +89,7 @@
 - [experience/2026-12-20-huangquan-trial-clear20.md](experience/2026-12-20-huangquan-trial-clear20.md)：黄泉试用首轮失败重置后第二轮秘技捷径＋自动战斗通关，活动页实领星琼20；通关另解锁成就肠胃清道夫再领星琼5；12-20新增220、跨日弹窗证据1980。
 - [experience/2026-12-20-astropolis-achievement-leads.md](experience/2026-12-20-astropolis-achievement-leads.md)：千星城低成本成就外部线索盘点（打沙堡、踢沙滩排球、读姓名卡、四故人重逢等），仅待验证路线，未触发不计账。
 - [experience/2026-12-22-early-daily.md](experience/2026-12-22-early-daily.md)：按用户“今天只每日”限定，在12-21游戏日尾盘从0做到500；登录+收委托+12次藏珍之蕾耗120主开拓力带临时支援，清完三档星琼弹窗10+10+40=60，全领无红点后停止。
+- [experience/2026-12-23-early-daily.md](experience/2026-12-23-early-daily.md)：12-22游戏日尾盘新每日从0到500；收23小时成熟委托+登录+120主开拓力带临时支援，实领60星琼，跨日弹窗累计2100。
 
 ### 参考资料与第三方数据
 
