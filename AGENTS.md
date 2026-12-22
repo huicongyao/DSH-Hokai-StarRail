@@ -31,6 +31,7 @@
 | 下一项候选、已停放项 | [docs/backlog.md](docs/backlog.md) |
 | 游戏是什么、稳定规则数值 | [游戏概览](docs/game/overview.md)、[每日基线](docs/game/daily-baseline.md) |
 | 已验证的每日做法与完成判定 | [docs/playbooks/daily.md](docs/playbooks/daily.md) |
+| 官方CUA持续右键转镜、按任务箭头走位 | [大世界镜头/走位playbook](docs/playbooks/cua-camera-control.md)（先看适用范围与验收；不把单次drag当转镜成功） |
 | 高难PVE机制与配队自查 | [docs/game/combat-roles-and-kits.md](docs/game/combat-roles-and-kits.md)、[docs/playbooks/pve-mechanism-review.md](docs/playbooks/pve-mechanism-review.md) |
 | 某个日期的一次观察/异常 | `docs/experience/`，按日期查，不当永久规则 |
 | 第三方 StarRailRes 究竟存了哪些数据 | [第三方数据清单](docs/reference/starrailres.md)（固定提交快照，不是官方实时数据） |

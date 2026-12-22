@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | 了解项目目标和现状 | [根 README](../README.md) | [架构](architecture.md)、[迭代方法](iteration.md) |
 | 今天实际执行每日流程 | [每日 playbook](playbooks/daily.md) | [每日基线](game/daily-baseline.md)、[第二轮实机记录](experience/2026-12-15-evening-second-daily-run.md) |
+| 用官方CUA转3D大世界镜头、朝任务箭头走位 | [持续右键转镜与走位playbook](playbooks/cua-camera-control.md) | [本次实机验证经过](experience/2026-12-20-love-ghost-robot-opening.md)；限定在原生支持右键环视的大世界 |
 | 核对游戏规则/数值/术语 | [游戏概览](game/overview.md) | [每日基线](game/daily-baseline.md)；限时规则查经验，不当稳定常数 |
 | 打高难PVE/理解配队与机制 | [机制门禁](playbooks/pve-mechanism-review.md) | [战斗宏观地图：命途/定位/技能/星魂](game/combat-roles-and-kits.md)；具体数值读当期游戏内技能 |
 | 查第三方 StarRailRes 存了什么、版本/许可是什么 | [StarRailRes 数据清单](reference/starrailres.md) | 上游 `third_party/StarRailRes/README.md`；先确认固定 commit 未升级 |
@@ -22,7 +23,7 @@
 3. **[docs/architecture.md](architecture.md)**：系统责任边界、不可违反的运行时不变量、自主性升级门槛；当前是设计基线，不是已实现声明。
 4. **[docs/iteration.md](iteration.md)**：证据阶梯、迭代协议、验收、自改边界与垃圾回收；过程账本在 `iterations/`，候选优先在 `backlog.md`。
 5. **L1 事实 `game/`**：稳定规则、数值、术语，带核验日期/版本/区服/来源。[overview](game/overview.md) · [daily-baseline](game/daily-baseline.md)。
-6. **L2 做法 `playbooks/`**：经重复实机验证的可执行流程、停止条件、完成判定。目前只有 [daily](playbooks/daily.md)（手工流程，未代码化）。
+6. **L2 做法 `playbooks/`**：经重复实机验证的可执行流程、停止条件、完成判定，例如 [daily](playbooks/daily.md)（手工流程，未代码化）与[官方CUA持续右键转镜/走位](playbooks/cua-camera-control.md)。
 7. **L3 一手经验 `experience/`**：带日期原始观察/异常；允许不确定，不自动升格成事实。
 8. **运行产物 `artifacts/`**：本地证据，含账号信息，不入 Git；文档中出现该目录链接仅在本机有效。
 
@@ -47,6 +48,7 @@
 
 - [playbooks/daily.md](playbooks/daily.md)：已连续三轮实机验证的手工日常路线、默认资源策略、失败处理和完成判定。
 - [playbooks/pve-mechanism-review.md](playbooks/pve-mechanism-review.md)：高难PVE开打前机制卡、实战健康检查、失败根因分类与单变量重试规则；由深层梦魇B→A348部分验证。
+- [playbooks/cua-camera-control.md](playbooks/cua-camera-control.md)：官方CUA的跨任务通用手势：`drag`复位不代表转镜，改用右键down＋分步mouseMove＋up，松手后以固定参照物验收；再按任务箭头用镜头相对W/A/S/D走近F交互。已双向复现，限定于支持右键环视的大世界，不据一次性成功写成全场景保证。
 
 ### L3 实机经验（本地证据链接仅本机有效）
 

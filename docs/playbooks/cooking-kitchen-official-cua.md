@@ -9,7 +9,7 @@
 1. 用户把游戏点在前台。用户发言/操作后焦点可能回到DSH，`FOREGROUND_REQUIRED` 不是重试理由：先解释需要前台，请用户单击游戏窗口；不要自行切换输入方式。
 2. 第一次官方 `mouseMove/click/pressKey(...,{useSystemInput:true})` 触发 DSH审批，由用户明确允许。获批后本会话复用。
 3. 以 `w.getScreenshot()` 验证：系统鼠标移动 `hoverRoute:'system-pointer', systemPointerMoved:true`；点击/按键需画面或数值变化。`dispatched:true` 不证明游戏响应。
-4. 官方 API 映射：`w.click([x,y],{useSystemInput:true})`、`w.pressKey('R',[],{useSystemInput:true})`、`w.sendKeyEvent('1','down'/'up',{useSystemInput:true})`、`w.toggleMouse('left','down'/'up',{useSystemInput:true})`。拖拽用官方 `mouseMove` 到起点→`toggleMouse down`→多次官方`mouseMove`插值到终点→`toggleMouse up`，不可用自制Win32。
+4. 官方 API 映射：`w.click([x,y],{useSystemInput:true})`、`w.pressKey('R',[],{useSystemInput:true})`、`w.sendKeyEvent('1','down'/'up',{useSystemInput:true})`、`w.toggleMouse('left','down'/'up',{useSystemInput:true})`。拖拽用官方 `mouseMove` 到起点→`toggleMouse down`→多次官方`mouseMove`插值到终点→`toggleMouse up`，不可用自制Win32。这里左键拖拽用于厨房交互；大世界右键持续环视与W/A/S/D走位的独立手势、验收与范围见[官方CUA转镜/走位playbook](cua-camera-control.md)。
 
 ## 已验证的1-1时序（初始Lv1、未升级）
 

@@ -9,6 +9,7 @@
 - 新上下文/智能体：先读 [AGENTS.md](AGENTS.md)（短入口、目标与硬边界），再按任务从 [文档地图](docs/README.md) 选路。
 - 想了解架构和迭代：读 [系统架构](docs/architecture.md)、[迭代方法](docs/iteration.md) 与 [候选池](docs/backlog.md)。
 - 想实际做一天日常：读 [每日 playbook](docs/playbooks/daily.md)（手工流程）。
+- 想在3D大世界用官方CUA环视并走到任务点：读[持续右键转镜与走位](docs/playbooks/cua-camera-control.md)；这是经双向实机复现的输入层技巧，不是任务专用坐标。
 - 想理解命途/队伍职责或准备高难PVE：先读 [战斗宏观地图](docs/game/combat-roles-and-kits.md)，开打前过一遍 [高难PVE机制门禁](docs/playbooks/pve-mechanism-review.md)。
 
 ## 当前进展
