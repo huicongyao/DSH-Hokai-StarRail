@@ -92,6 +92,7 @@
 - [experience/2026-12-20-astropolis-achievement-leads.md](experience/2026-12-20-astropolis-achievement-leads.md)：千星城低成本成就外部线索盘点（打沙堡、踢沙滩排球、读姓名卡、四故人重逢等），仅待验证路线，未触发不计账。
 - [experience/2026-12-22-early-daily.md](experience/2026-12-22-early-daily.md)：按用户“今天只每日”限定，在12-21游戏日尾盘从0做到500；登录+收委托+12次藏珍之蕾耗120主开拓力带临时支援，清完三档星琼弹窗10+10+40=60，全领无红点后停止。
 - [experience/2026-12-23-early-daily.md](experience/2026-12-23-early-daily.md)：12-22游戏日尾盘新每日从0到500；收23小时成熟委托+登录+120主开拓力带临时支援，实领60星琼，跨日弹窗累计2100。
+- [experience/2026-12-24-daily.md](experience/2026-12-24-daily.md)：12-24游戏日深夜新每日0→500；满额委托＋登录＋12次藏珍之蕾耗120主开拓力带临援，三笔弹窗10+10+40=60星琼，跨日弹窗累计2160。
 
 ### 参考资料与第三方数据
 
