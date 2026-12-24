@@ -81,7 +81,7 @@
 - [experience/2026-12-20-pixel-plane-pro-league.md](experience/2026-12-20-pixel-plane-pro-league.md)：同日职业联赛解锁；用新卡带解锁灼烧机型赛道魔术，仍选钢铁凶兽开独立新局，开局6金装火力青春王/海螺号角/留玻璃弹子、检修区得物理破解器；首战小帅满血盾166大胜；尚无新职业积分结算。
 - [experience/2026-12-20-pixel-plane-pro-zone4.md](experience/2026-12-20-pixel-plane-pro-zone4.md)：职业联赛区段4续战；升级2星火力青春王、3星三角尺、3星核心与3星眼镜，黄桃罐头加速叠盾，满血3600击败咕咕王（盾3447、核心4541伤害），进入最终区段5；无新星琼结算。
 - [experience/2026-12-20-pixel-plane-pro-clear.md](experience/2026-12-20-pixel-plane-pro-clear.md)：职业联赛首通夺冠；区段5满血强化加10200HP，击败绯英结算17500积分→40500/50000，实际领取30000/40000星薪金合并弹窗星琼100；12-20本会话新增190、跨日弹窗证据1950。
-- [experience/2026-12-20-love-ghost-robot-opening.md](experience/2026-12-20-love-ghost-robot-opening.md)：爱幽灵与机器人机铠设计长线档案：实完成四单、买6×6科技后升Lv4、升星1061/1000；两档股东分红实领**星琼40＋40**（弹窗证据2160→2200→2240），并实打通过升星考核（限定橙流星芯片、集成165%、力量A、流星2/2）取得悖论追寻者并升至可接2星订单；下档Lv6含40待冲。
+- [experience/2026-12-20-love-ghost-robot-opening.md](experience/2026-12-20-love-ghost-robot-opening.md)：爱幽灵与机器人机铠设计长线档案：已过升星考核并实完成2星订单，集成190%双B三特征实得945活动币，升星2006/3200、设计等级Lv5、币1506；两档股东分红实领**星琼40＋40**（弹窗证据2160→2200→2240），Lv5非星琼分红与任务40未领不计，下档Lv6含40待冲。
 - [experience/2026-12-20-boost-grand-prix-opening.md](experience/2026-12-20-boost-grand-prix-opening.md)：超限狂飙大奖赛入口核查；休闲剧情约1.5小时预览余200，任务千星城狂飙飞车需到P房找知更鸟/砂金；已经前往传送回海滨公园，尚未触发正式对白或到账。
 - [experience/2026-12-20-reward-track-recheck.md](experience/2026-12-20-reward-track-recheck.md)：晚间奖励轨审计；货币战争晋升0/800，5级星琼120仅预览；顶部红点实为归程签到，第3日200仍绑定永久光锥选择不代选，本轮无新增到账。
 - [experience/2026-12-20-differential-universe-reset-audit.md](experience/2026-12-20-differential-universe-reset-audit.md)：周期重置前约7h51；积分12600/18000、拟合25级200/800，26–30级与周期近期档不列星琼，未开新局无消耗。
